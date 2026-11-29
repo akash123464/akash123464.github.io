@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome to Wishwork</title>
+<style>
+  :root { --bg:#fbf7f0; --ink:#1f2a2e; --accent:#0f766e; --muted:#5b6b70; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#10191c; --ink:#f1ede4; --accent:#2dd4bf; --muted:#9db0b5; }
+  }
+  * { box-sizing:border-box; }
+  html,body { height:100%; margin:0; }
+  body {
+    display:flex; align-items:center; justify-content:center;
+    background:var(--bg); color:var(--ink);
+    font-family:Georgia,"Times New Roman",serif; padding:24px; text-align:center;
+  }
+  h1 { font-size:clamp(2.2rem,9vw,4.5rem); line-height:1.1; margin:0 0 12px; font-weight:700; }
+  h1 span { color:var(--accent); }
+  p { margin:0; color:var(--muted); font-family:system-ui,sans-serif; font-size:1.05rem; }
+</style>
+</head>
+<body>
+  <main>
+    <h1>Welcome to <span>Wishwork</span></h1>
+    <p>You're logged in. More is coming soon.</p>
+  </main>
+</body>
+</html>
