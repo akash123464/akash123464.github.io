@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wishwork – Cloud kitchen management and banking jobs</title>
+<meta name="description" content="Wishwork sets up and runs your cloud kitchen, and connects you with jobs in the banking sector.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✦</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top">Wishwork</a>
+    <nav>
+      <a href="#kitchen">Cloud kitchen</a>
+      <a href="#jobs">Banking jobs</a>
+      <a class="pill" href="#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <h1>Your kitchen, run.<br>Your career, placed.</h1>
+    <p class="lead">Wishwork sets up and manages cloud kitchens, and connects people with jobs in banking.</p>
+    <div class="cta">
+      <a class="btn" href="#kitchen">Start a cloud kitchen</a>
+      <a class="link" href="#jobs">Browse banking jobs ›</a>
+    </div>
+  </section>
+
+  <section id="kitchen" class="band">
+    <div class="wrap">
+      <h2>Cloud kitchen management</h2>
+      <p class="sub">You bring the food idea. We handle everything else, from licences to listings.</p>
+      <div class="grid">
+        <article class="card"><h3>Setup</h3><p>Location, layout, equipment and vendor sourcing, planned for delivery-only cooking.</p></article>
+        <article class="card"><h3>Licences and compliance</h3><p>FSSAI, GST and local permits, filed and tracked for you.</p></article>
+        <article class="card"><h3>Technology</h3><p>Menu listing on Zomato and Swiggy, order dashboards, billing and inventory tools.</p></article>
+        <article class="card"><h3>Daily operations</h3><p>Staffing, supplies, quality checks and reporting, so you can focus on growth.</p></article>
+      </div>
+      <h3 class="steps-title">How it works</h3>
+      <ol class="steps">
+        <li><b>Talk to us.</b> Tell us your cuisine, city and budget.</li>
+        <li><b>We build.</b> Your kitchen is set up, licensed and listed online.</li>
+        <li><b>We run it.</b> You get orders, we handle operations and send reports.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="jobs" class="wrap section">
+    <h2>Banking jobs</h2>
+    <p class="sub">Current openings in the banking sector. Tap Apply to message us on WhatsApp.</p>
+    <div id="job-list" class="jobs" aria-live="polite"></div>
+  </section>
+
+  <section id="contact" class="band">
+    <div class="wrap narrow">
+      <h2>Get in touch</h2>
+      <p class="sub">Tell us what you need. We reply on WhatsApp.</p>
+      <div class="form" id="contact-form">
+        <label>Your name<input id="f-name" autocomplete="name"></label>
+        <label>I am interested in
+          <select id="f-topic">
+            <option>Cloud kitchen management</option>
+            <option>Banking jobs</option>
+          </select>
+        </label>
+        <label>Message<textarea id="f-msg" rows="4"></textarea></label>
+        <button class="btn" id="send" type="button">Send on WhatsApp</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <span>© <span id="yr"></span> Wishwork. All rights reserved.</span>
+  <span>wishwork.online</span>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
